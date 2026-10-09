@@ -18,7 +18,7 @@ For more details, please visit our [paper page](https://arxiv.org/abs/2609.38136
 pip install -r requirements.txt
 ```
 
-**Pre-trained Models** &ensp; Download the following weights, place them in the `/model` folder, and specify their paths in `config.json`:
+**Pre-trained Models** &ensp; Download the following weights, place them in the `/models` folder, and specify their paths in `config.json`:
 
 - **Vision Encoders**: [CLIP](https://github.com/openai/CLIP), [Robust-CLIP](https://huggingface.co/chs20/FARE4-ViT-B-16-laion2B-s34B-b88K), [CSD-CLIP](https://github.com/learn2phoenix/CSD/), [DINO](https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m)
 - **Image Generators**: [SDXL](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0), [IP-Adapter](https://huggingface.co/h94/IP-Adapter)
